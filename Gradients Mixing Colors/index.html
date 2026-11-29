@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 
+        Gradients 
+        linear-gradient( Direction || or angle , Color stop 1 , color stop 2 , color stop 3.....)
+        
+        */
+
+        
+/* .title {
+    display: inline-block;
+
+    background-image: linear-gradient(
+        to right,
+        #006eff 0%,
+        #ff008c 50%,
+        #ff1e1e 100%
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+}
+
+    .test2{
+        background-image:  
+            radial-gradient(circle at 15% 30%, #006eff 0%, transparent 50%),
+            radial-gradient(circle at 85% 25%, #ff008c 0%, transparent 50%),
+            radial-gradient(circle at 50% 90%, #ff1e1e 0%, transparent 50%);
+            background-color: #050816;
+            width: 400px;
+            height: 200px;/
+        } */
+
+/* by directions */
+    .div1{
+        background-image: linear-gradient(to right , red , blue);
+        width: 400px;
+        height: 200px;
+        }
+    .div2{
+        background-image: linear-gradient(to left , green , red);
+        width: 400px;
+        height: 200px;
+        }
+    .div3{
+        background-image: linear-gradient(to top , green , red);
+        width: 400px;
+        height: 200px;
+        }
+    .div4{
+        background-image: linear-gradient(to bottom , green , red);
+        width: 400px;
+        height: 200px;
+        } 
+        
+/* by degrees */
+
+.div5{
+        background-image: linear-gradient(0deg , green , red); /*also top*/
+        width: 400px;
+        height: 200px;
+        } /*inspect and increase the degree 0deg => top  90deg => right 180deg=>bottom 270deg=>left*/
+.div6{
+        background-image: linear-gradient(to right , red 80%, green 15px , blue ,yellow);
+        width: 400px;
+        height: 200px;
+        } /*we can add optional percentage or pixels in meaning how much space it take*/
+        
+
+        .professional-example{
+            
+            width: 400px;
+            height: 200px;
+            background-color: #eee;
+            margin: 20px auto;
+            padding: 10px;
+            position: relative;
+        }
+        div::before{
+            content: '';
+            position: absolute;
+            top: -5px;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background-color: red;
+            background-image: linear-gradient(
+            to right ,
+            #2980b2 0% ,
+            #2980b2 20% ,
+            #27ae60 20% ,
+            #27ae60 40% ,
+            #d35400 40% ,
+            #d35400 60% ,
+            #8e44ad 60% ,
+            #8e44ad 80% ,
+            #c0392b 80% ,
+            #c0392b 100%
+            ) ;
+        }
+    </style>
+</head>
+<body>
+    <!-- <div class="test2">
+        <p>done by me</p>
+    </div>
+    <br>
+    <h1 class="title">Done by me</h1> -->
+
+    <div class="div1">
+        <p>continue course</p>
+    </div>
+    <br>
+    <div class="div2">
+        <p></p>
+    </div>
+    <br>
+    <div class="div3">
+        <p></p>
+    </div>
+    <br>
+    <div class="div4">
+        <p></p>
+    </div>
+    <br>
+    <div class="div5">
+        <p></p>
+    </div>
+    <br>
+    <div class="div6">
+        <p></p>
+    </div>
+
+    <br>
+
+    <div class="professional-example"></div>
+</body>
+</html>
