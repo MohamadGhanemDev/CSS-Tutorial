@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+   /* Caret flashing pointer color in input  */
+        p{
+            /* caret-color: transparent; */
+            caret-color: red;
+        }
+        input{
+            caret-color: blue;
+        }
+
+        /* pinter when hovering the mouse , event when happened click, hover */
+        a:hover{
+            color: red;
+            pointer-events: none; /*in advance things it used in for example hangman game to don't let the letter clicked again*/
+        }
+    </style>
+</head>
+<body>
+    <input type="text">
+    <a href="https://www.google.com/">Google</a>
+    <p contenteditable="true">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Maiores asperiores cum quidem dicta! Ipsam quidem quos saepe aspernatur tenetur quaerat, nostrum fugiat at amet obcaecati nesciunt, voluptas voluptatibus? Nesciunt, eum.</p>
+
+</body>
+</html>
