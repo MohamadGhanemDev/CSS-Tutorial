@@ -1,0 +1,139 @@
+
+div{
+    width: 100px;
+    padding: 10px;
+    text-align: center;
+    color: white;
+    position: absolute;
+}
+/* NOTE: Z-INDEXING DON'T WORK WITHOUT POSITION*/
+
+.one{
+    background-color: red;
+    left: 20px;
+    top: 20px;
+}
+
+.two{
+    background-color: green;
+    left: 15px;
+    top: 15px;
+}
+
+.three{
+    background-color: blue;
+}
+
+
+.four{
+    background-color: red;
+    left: 20px;
+    top: 20px;
+    z-index: 3;
+}
+
+.five{
+    background-color: green;
+    left: 15px;
+    top: 15px;
+    z-index: 2;
+}
+
+.six{
+    background-color: blue;
+    z-index: 1;
+}
+
+
+.seven{
+    background-color: red;
+    z-index: 3;
+    
+}
+
+.eight{
+    background-color: green;
+    
+    
+}
+
+.nine{
+    background-color: blue;
+    /*z-index: 3;*/ /*when remove this COMMENT the BLUE one will be shows because of the of the arranging og html elements and the z indexing*/
+}
+
+
+.div-one{
+    width: 100px;
+    
+    padding: 10px;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+.group{
+    position: relative;
+    height: 100px;
+}
+.ten, .eleven, .twelve{
+    position: relative;
+    width: 100px;
+}/* without this they still take the absolute from the main div at the top*/
+
+.ten{
+    background-color: red;
+    /* top: 75px;  */
+    top: 85px; 
+    z-index: 1;
+}
+/* 
+Content box: 100 × 18 (18px is the actual text height)
+Padding: 10px on all four sides (top, right, bottom, left)
+Border: 0
+Margin: 0
+
+Total height of ONE box (like .ten, .eleven, or .twelve):
+
+padding-top (10) + content height (18) + padding-bottom (10) = 38px
+
+So each of your three divs is 38px tall, edge to edge.
+
+Now let's calculate the distance from .ten's top to .twelve's top:
+
+In normal flow (before any top offset), the divs stack directly one after another (no margin, so no gap between them):
+
+.ten   starts at 0px
+.eleven starts at 38px   (right after .ten's 38px height)
+.twelve starts at 76px   (38 + 38, right after .eleven's 38px height)
+
+So the vertical distance between the top of .ten and the top of .twelve is exactly:
+
+38px + 38px = 76px
+
+Why 60px didn't work:
+
+top: 60px moves .ten down 60px from its own starting position. But .twelve doesn't start until 76px down. So at 60px, .ten has only moved as far as roughly halfway into .eleven — it hasn't even reached .twelve yet.
+
+Why 85px worked:
+
+top: 85px pushes .ten past the 76px mark (where .twelve begins), so .ten now visually overlaps into .twelve by about 85 − 76 = 9px. That's the little bit of overlap you were seeing.
+
+The exact formula:
+
+top offset to just touch .twelve's top edge = height(.ten) + height(.eleven) = 76px
+top offset to overlap by Npx = 76px + N
+
+So if you want, say, exactly 15px of .ten overlapping .twelve, you'd set top: 91px (76 + 15).
+
+This is why your padding/content values matter — if you ever change padding or font-size, this 38px-per-box number changes, and so does the 76px target. Always check the DevTools box model (like you just did) to get the real numbers instead of guessing.
+*/
+
+.eleven{
+    background-color: green;
+    
+}
+
+.twelve{
+    background-color: blue;
+
+}
