@@ -1,0 +1,41 @@
+div{
+    color: white;
+    width: 100px;
+    padding: 10px  ;
+    
+}
+
+.one{
+    background-color: red;
+    position: absolute;
+    /* left: 40px; */
+    bottom: 0;
+    right: 0;
+}
+
+.two{
+    background-color: green;
+
+}
+
+.three{
+    background-color: palevioletred;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
+
+
+.parent{
+    width: 500px;
+    height: 300px;
+    background: blue;
+    position: relative;
+}
+
+
+/*
+absolute the element go out frm the workflow , in meaning the next element go under the absolute element
+if we need to manage an element to be absolute inside a parent the parent must be relative or 
+this child element will find the main parent
+*/
