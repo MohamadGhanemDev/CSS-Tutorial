@@ -1,0 +1,25 @@
+div{
+    color: white;
+    width: 200px;
+    padding: 10px 0;
+    border: 1px solid black;
+}
+
+.one{
+    background-color: red;
+    margin-top: 100px;
+    border: none;
+    position: static;
+    top: 5000px;
+}
+
+.two{
+    background-color: green;
+    border: none;
+}
+
+/*
+-the static: if the element if i put margin top for the .one div it will push all the elements 
+under it and stay in the same place also top right bottom left don't control it.
+
+*/
