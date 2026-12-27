@@ -1,0 +1,12 @@
+body{
+    min-height: 5000px;
+}
+
+div{
+    background-color: red;
+    color: white;
+    padding: 10px;
+    position: sticky;
+    /* top: 0; */
+    top: 40px;
+}
