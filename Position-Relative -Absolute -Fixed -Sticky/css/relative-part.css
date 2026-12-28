@@ -1,0 +1,27 @@
+div{
+    color: white;
+    width: 200px;
+    padding: 10px 0;
+    border: 1px solid black;
+}
+
+.one{
+    background-color: red;
+    margin-top: 100px;
+    border: none;
+    position: relative;
+    top: 20px;
+    left: 10px;
+    /* bottom: 10px; */
+}
+
+.two{
+    background-color: green;
+    border: none;
+}
+
+/*
+relative is percentage can controlled by top right bottom left and the element start move
+above the other elements. accepts positive values and negative ones ,
+also relative works according to it self (the element in the workflow the opposite of absolute) 
+*/
