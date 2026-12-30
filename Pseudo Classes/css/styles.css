@@ -1,0 +1,65 @@
+/* Pseudo Classes (fake)
+
+example we put a (link) with colon : 
+    => a:hover 
+    
+    hover is a state which is fake class it is a state for an element according to it for some reason
+
+*/
+
+.one{
+    background-color: red;
+    color: white;
+}
+
+.two{
+    background-color: #eee;
+    width: 100px;
+    height: 100px;
+}
+p{
+    background-color: #eee;
+    width: 100px;
+    height: 100px;
+}
+
+a{
+    color: rgb(0, 255, 0);
+    text-decoration: none;
+}
+
+a:hover{
+    color: rgb(84, 123, 231);
+}
+
+/* .ch + label{
+    color: red;
+} */
+
+.ch:checked + label{
+    color: red;
+}
+
+/* .ch:checked{
+    display: none;
+} */
+
+a:visited{
+    color: rgb(255, 56, 172);
+}/*inspect => force state => hover*/
+
+div:empty{
+    border: 10px solid rgb(209, 59, 84);
+}
+
+/* :empty{
+    border: 10px solid rgb(209, 59, 84);
+} */
+
+.in{
+    border: 2px solid rgb(24, 24, 194);
+}
+.in:focus{
+    border: solid yellow;
+    outline: none;
+} /* inspect element right click on input word code then click force state then click focus then manage the color etc...*/
